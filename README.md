@@ -68,12 +68,9 @@
     <td width="35%" align="center" valign="middle">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./ascii-dark.svg" />
-        <img src="./<img width="150" height="150" alt="ascii-dark" src="https://github.com/user-attachments/assets/8b04b01a-84ac-4fb8-8a42-60006adae4ae" /><img width="150" height="150" alt="ascii-light" src="https://github.com/user-attachments/assets/8f82ea16-01db-4ae9-8a07-a55e32804315" />
--light.svg" width="100%" alt="ASCII portrait of Geetha Punukollu" />
+        <img src="./ascii-light.svg" width="100%" alt="ASCII portrait of Geetha Punukollu" />
       </picture>
- <img width="150" height="150" alt="ascii-light" src="https://github.com/user-attachments/assets/4a223ff6-6adf-4e35-9054-bef8030e076d" />
-<img width="150" height="150" alt="ascii-dark" src="https://github.com/user-attachments/assets/a73c1fdb-9af4-404b-bef8-2651d7e34ec5" />
-   </td>
+    </td>
   </tr>
 </table>
 
