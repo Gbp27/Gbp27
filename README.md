@@ -211,6 +211,17 @@ jobs:
 <br />
 <br />
 
+<!-- ═══════════════ GUESTBOOK ═══════════════ -->
+
+<h2>📖 Sign My Guestbook</h2>
+
+<a href="https://github.com/Gbp27/Gbp27/issues/new?title=Guestbook&amp;body=Hi!%20My%20name%20is%20...%20and%20I%27m%20building%20...">
+  <img src="./guestbook.svg" width="600" alt="Open guestbook. Click to sign." />
+</a>
+
+<br />
+<br />
+
 <!-- ═══════════════ CONNECT ═══════════════ -->
 
 <h2>💌 Let's Connect</h2>
