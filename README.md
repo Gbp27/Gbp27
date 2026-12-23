@@ -50,14 +50,14 @@
 
 <!-- ═══════════════ ABOUT ME ═══════════════ -->
 
-<h2>🎀 About Me</h2>
+<h2>About Me</h2>
 
 <table align="center" width="100%">
   <tr>
     <td width="65%" align="center" valign="middle">
       <br />
       <p>I build <b>LLM agents</b>, <b>retrieval systems</b> and <b>data pipelines</b><br />that show where their answers come from.</p>
-      <p>💼 <b>Data and AI Engineer</b> at Langan<br /><sub>Adaptive interview agents, RAPTOR retrieval and grounded RAG chat</sub></p>
+      <p>💼 <b>AI Engineer</b> at Langan<br /><sub>Adaptive interview agents, RAPTOR retrieval and grounded RAG chat</sub></p>
       <p>🚀 <b>Former Summer AI Research Intern</b> at NASA<br /><sub>Monte Carlo uncertainty quantification for ML models</sub></p>
       <p>☀️ <b>Space Weather Researcher</b> at NJIT<br /><sub>Deep learning ensembles for solar flare forecasting</sub></p>
       <p>🎓 <b>B.S. in Computer Science</b>, Business Minor<br /><sub>NJIT, Albert Dorman Honors College, December 2026</sub></p>
@@ -78,7 +78,7 @@
 
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 
-<h2>💗 Tech Stack</h2>
+<h2>Tech Stack</h2>
 
 <h4>Languages</h4>
 
@@ -136,7 +136,7 @@
 
 <!-- ═══════════════ GITHUB STATS ═══════════════ -->
 
-<h2>🌷 GitHub Activity</h2>
+<h2>GitHub Activity</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Gbp27&amp;hide_border=true&amp;background=00000000&amp;stroke=EF93C4&amp;ring=FF69B4&amp;fire=FF69B4&amp;currStreakNum=F8BBD0&amp;currStreakLabel=FF69B4&amp;sideNums=F8BBD0&amp;sideLabels=EF93C4&amp;dates=F8BBD0" />
@@ -156,7 +156,7 @@
 
 <!-- ═══════════════ CONTRIBUTION SNAKE ═══════════════ -->
 
-<h2>🐍 Contribution Snake</h2>
+<h2>Contribution Snake</h2>
 
 <!--
   GITHUB ACTION
@@ -213,7 +213,7 @@ jobs:
 
 <!-- ═══════════════ GUESTBOOK ═══════════════ -->
 
-<h2>📖 Sign My Guestbook</h2>
+<h2>Sign My Guestbook</h2>
 
 <a href="https://github.com/Gbp27/Gbp27/issues/new?title=Guestbook&amp;body=Hi!%20My%20name%20is%20...%20and%20I%27m%20building%20...">
   <img src="./guestbook.svg" width="600" alt="Open guestbook. Click to sign." />
@@ -224,7 +224,7 @@ jobs:
 
 <!-- ═══════════════ CONNECT ═══════════════ -->
 
-<h2>💌 Let's Connect</h2>
+<h2>Let's Connect</h2>
 
 <p>Open to conversations about Data and AI engineering, LLM agents and ML research.</p>
 
