@@ -1,19 +1,3 @@
-<!--
-  SETUP
-  1. Create a public repository named exactly like your username: Gbp27/Gbp27
-  2. Save this file as README.md in that repository.
-  3. Find and replace each placeholder:
-       Gbp27        GitHub username
-       [YOUR_PROFILE_IMAGE]   Image or GIF URL, or a path such as ./assets/profile.png
-       geetha-p-g26        The part after linkedin.com/in/
-       [YOUR_X]               X handle, without @
-       [YOUR_INSTAGRAM]       Instagram handle, without @
-       [YOUR_TIKTOK]          TikTok handle, without @
-       [YOUR_YOUTUBE]         YouTube handle, without @
-       [YOUR_EMAIL]           Email address
-  4. Set up the snake workflow (see the comment in the Contribution Snake section).
--->
-
 <div align="center">
 
 <!-- ═══════════════ BANNER ═══════════════ -->
@@ -31,7 +15,7 @@
 <!-- ═══════════════ TYPING TEXT ═══════════════ -->
 
 <a href="https://github.com/Gbp27">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=FF69B4&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Data+%26+AI+Engineer;LangGraph+agents+and+RAG+pipelines;Machine+learning+for+space+weather;Computer+Science+%40+NJIT+Honors;Toastmasters+Area+Director" alt="Data and AI Engineer, LangGraph agents and RAG pipelines, machine learning for space weather, Computer Science at NJIT Honors, Toastmasters Area Director" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=900&amp;color=FF69B4&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Data+%26+AI+Engineer;LangGraph+agents+and+RAG+pipelines;Machine+learning+for+space+weather;Computer+Science+%40+NJIT+Honors" alt="Data and AI Engineer, LangGraph agents and RAG pipelines, machine learning for space weather, Computer Science at NJIT Honors" />
 </a>
 
 <br />
