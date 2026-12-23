@@ -76,6 +76,21 @@
 
 <br />
 
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+
+<h2>Projects &amp; Research</h2>
+
+<p><sub>← swipe or scroll sideways to browse →</sub></p>
+
+<pre><a href="[TIKERTALK_URL]"><img src="./cards/tikertalk.svg" width="380" alt="TikerTalk: turns SEC filings and earnings calls into cited briefs"
+/></a> <a href="[KUDEN_URL]"><img src="./cards/kuden.svg" width="380" alt="Kuden: onboarding agent that answers new-hire questions with sources"
+/></a> <a href="[MERIDIAN_URL]"><img src="./cards/meridian.svg" width="380" alt="Meridian: application tracker for job seekers"
+/></a> <a href="[SPACE_WEATHER_URL]"><img src="./cards/space-weather.svg" width="380" alt="Solar Flare Forecasting: deep learning research at NJIT"
+/></a> <a href="[NASA_URL]"><img src="./cards/ml-uncertainty.svg" width="380" alt="ML Uncertainty Testing: Monte Carlo research internship at NASA"
+/></a></pre>
+
+<br />
+
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 
 <h2>Tech Stack</h2>
